@@ -1,6 +1,22 @@
 Changelog
 ====
 
+0.3.1:
+    * Add `Trie::get_all_ancestor_values`, which iterates over the values of all stored keys
+      that are prefixes of a given key, shortest first (#84)
+    * Add `Trie::get_all_ancestor_values_bytes`, a faster version for `Trie<Vec<u8>, V>` that
+      allocates less (#84)
+    * Remove an unnecessary clone (#81)
+    * Released 01/12/2026
+
+0.3.0:
+    * Breaking: update `endian-type` to v0.2. `TrieKey` is now implemented for the
+      `BigEndian` and `LittleEndian` types from `endian-type` v0.2 instead of v0.1 (#78)
+    * Breaking: update to Rust 2024 edition, which requires Rust 1.85 or newer (#78)
+    * Implement `TrieKey` for `PathBuf` and `Path` on Windows (#76)
+    * Replace Travis CI with GitHub Actions (#66, #77)
+    * Released 16/09/2025
+
 0.2.1:
     * Implement `TrieKey` for vectors of integers (#63)
     * Released 22/10/2020
